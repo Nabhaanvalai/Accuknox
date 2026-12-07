@@ -1,0 +1,28 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        { "id": "cloud-accounts", "name": "Cloud Accounts", "text": "2 connected accounts and 2 accounts not connected.", "visible": true },
+        { "id": "cloud-risk", "name": "Cloud Account Risk Assessment", "text": "9,659 checks: 7,253 passed, 1,689 failed, 681 warnings and 36 unavailable.", "visible": true }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "widgets": [
+        { "id": "namespace-alerts", "name": "Top 5 Namespace Specific Alerts", "text": "No graph data available.", "visible": true },
+        { "id": "workload-alerts", "name": "Workload Alerts", "text": "No graph data available.", "visible": true }
+      ]
+    },
+    {
+      "id": "registry",
+      "name": "Registry Scan",
+      "widgets": [
+        { "id": "image-risk", "name": "Image Risk Assessment", "text": "1,470 total vulnerabilities found in scanned images.", "visible": true },
+        { "id": "image-security", "name": "Image Security Issues", "text": "2 images require a security review.", "visible": true }
+      ]
+    }
+  ]
+}
